@@ -8,7 +8,7 @@ Family: psram
 
 Category: peripheral
 
-Repository: git@github.com:openecos-projects/ip-000010.git
+Repository: git@github.com:openecos-projects/axi4-psram-controller.git
 
 Upstream: https://github.com/oscc-ip/psram
 
